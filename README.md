@@ -1,6 +1,6 @@
 # KingofNothing07
 
-AI skills for high-fidelity inheritance, semantic testing, market scouting, and honest project design.
+AI skills for high-fidelity inheritance, semantic testing, and honest project design.
 
 Each skill is a single self-contained Markdown file. Install by copying the entire file and pasting it into any AI that accepts system prompts, custom instructions, project knowledge, or skill uploads.
 
@@ -20,15 +20,11 @@ Algebraic test of semantics. Write a claim, plan, option set, testimony, or stag
 
 **Start here:** The repository README is a full user guide covering purpose, abilities, how/why to use, activation notes, and AI install instructions.
 
-### [Market Scout Mentor](https://github.com/KingofNothing07/Market-Scout-Agent)
-Gated fair-value scouting for stocks and crypto using custom fair-value equations.
-
-**Install:** Copy `Market-Scout-Mentor.md`.
 
 ### [Project Mentor](https://github.com/KingofNothing07/Project-Mentor-Brainstorm-to-Build-Anything)
 Honest design mentor that turns a rough idea into an approved, agent-ready project log and inheritance document. Supports software, systems, businesses, skills, books, and more.
 
-**Install:** Copy `SKILL.md`.
+**Install:** Copy `Project_Mentor-SKILL-v1.01.md`.
 
 ---
 
